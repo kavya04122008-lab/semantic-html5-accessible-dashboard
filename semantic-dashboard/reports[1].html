@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Reports page for the Northstar enterprise dashboard.">
+  <title>Reports | Northstar Dashboard</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="topbar">
+    <a class="brand" href="index.html" aria-label="Northstar Dashboard home"><span class="brand-mark" aria-hidden="true">N</span><span>Northstar</span></a>
+    <button class="icon-button menu-toggle" type="button" aria-label="Toggle navigation" aria-controls="primary-navigation" aria-expanded="false">☰</button>
+    <nav id="primary-navigation" class="top-navigation" aria-label="Primary navigation">
+      <a href="index.html">Overview</a><a href="reports.html" aria-current="page">Reports</a><a href="settings.html">Settings</a>
+    </nav>
+    <div class="profile"><span class="status-dot" aria-hidden="true"></span><span class="profile-name">Alex Morgan</span><span class="avatar" aria-hidden="true">AM</span></div>
+  </header>
+  <div class="app-layout">
+    <aside class="sidebar" aria-label="Dashboard sidebar">
+      <p class="sidebar-heading">WORKSPACE</p>
+      <nav aria-label="Workspace navigation">
+        <a class="side-link" href="index.html"><span aria-hidden="true">▦</span> Overview</a>
+        <a class="side-link active" href="reports.html" aria-current="page"><span aria-hidden="true">▤</span> Reports</a>
+        <a class="side-link" href="settings.html"><span aria-hidden="true">⚙</span> Settings</a>
+      </nav>
+    </aside>
+    <main id="main-content" class="main-content" tabindex="-1">
+      <div class="page-heading"><div><p class="eyebrow">WORKSPACE</p><h1>Reports</h1><p class="muted">Review and filter your workspace reports.</p></div></div>
+      <section class="panel" aria-labelledby="filter-title">
+        <div class="panel-heading"><div><h2 id="filter-title">Find a report</h2><p class="muted">Use the filters to narrow the report list.</p></div></div>
+        <form class="filter-form" action="reports.html" method="get">
+          <div class="form-field"><label for="search-report">Search reports</label><input id="search-report" name="q" type="search" placeholder="Search by report name"></div>
+          <div class="form-field"><label for="report-status">Status</label><select id="report-status" name="status"><option value="">All statuses</option><option>Ready</option><option>Processing</option><option>Archived</option></select></div>
+          <button class="button button-primary" type="submit">Apply filters</button>
+        </form>
+      </section>
+      <section class="panel" aria-labelledby="report-list-title">
+        <div class="panel-heading"><div><h2 id="report-list-title">All reports</h2><p class="muted">Three reports in your workspace.</p></div></div>
+        <div class="table-wrap"><table>
+          <caption class="visually-hidden">Available reports with owner, creation date, and status.</caption>
+          <thead><tr><th scope="col">Report</th><th scope="col">Owner</th><th scope="col">Created</th><th scope="col">Status</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Monthly performance</th><td>Alex Morgan</td><td><time datetime="2026-11-30">30 Nov 2026</time></td><td><span class="pill pill-success">Ready</span></td></tr>
+            <tr><th scope="row">Customer growth</th><td>Olivia Chen</td><td><time datetime="2026-11-25">25 Nov 2026</time></td><td><span class="pill pill-progress">Processing</span></td></tr>
+            <tr><th scope="row">Q3 finance summary</th><td>Noah Williams</td><td><time datetime="2026-10-02">2 Oct 2026</time></td><td><span class="pill pill-muted">Archived</span></td></tr>
+          </tbody>
+        </table></div>
+      </section>
+      <footer class="page-footer"><p>© 2026 Northstar Workspace.</p><nav aria-label="Footer navigation"><a href="settings.html">Privacy</a><a href="mailto:support@example.com">Support</a></nav></footer>
+    </main>
+  </div>
+</body>
+</html>

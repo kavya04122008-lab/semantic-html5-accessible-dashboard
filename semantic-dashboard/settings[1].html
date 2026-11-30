@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Account and notification settings for Northstar Dashboard.">
+  <title>Settings | Northstar Dashboard</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="topbar">
+    <a class="brand" href="index.html" aria-label="Northstar Dashboard home"><span class="brand-mark" aria-hidden="true">N</span><span>Northstar</span></a>
+    <button class="icon-button menu-toggle" type="button" aria-label="Toggle navigation" aria-controls="primary-navigation" aria-expanded="false">☰</button>
+    <nav id="primary-navigation" class="top-navigation" aria-label="Primary navigation">
+      <a href="index.html">Overview</a><a href="reports.html">Reports</a><a href="settings.html" aria-current="page">Settings</a>
+    </nav>
+    <div class="profile"><span class="status-dot" aria-hidden="true"></span><span class="profile-name">Alex Morgan</span><span class="avatar" aria-hidden="true">AM</span></div>
+  </header>
+  <div class="app-layout">
+    <aside class="sidebar" aria-label="Dashboard sidebar">
+      <p class="sidebar-heading">WORKSPACE</p>
+      <nav aria-label="Workspace navigation">
+        <a class="side-link" href="index.html"><span aria-hidden="true">▦</span> Overview</a>
+        <a class="side-link" href="reports.html"><span aria-hidden="true">▤</span> Reports</a>
+        <a class="side-link active" href="settings.html" aria-current="page"><span aria-hidden="true">⚙</span> Settings</a>
+      </nav>
+    </aside>
+    <main id="main-content" class="main-content" tabindex="-1">
+      <div class="page-heading"><div><p class="eyebrow">PREFERENCES</p><h1>Settings</h1><p class="muted">Manage your profile and workspace notifications.</p></div></div>
+      <section class="panel settings-panel" aria-labelledby="profile-title">
+        <h2 id="profile-title">Profile information</h2>
+        <form id="settings-form">
+          <div class="form-grid">
+            <div class="form-field"><label for="full-name">Full name <span aria-hidden="true">*</span></label><input id="full-name" name="fullName" type="text" value="Alex Morgan" autocomplete="name" required minlength="2"></div>
+            <div class="form-field"><label for="email-address">Email address <span aria-hidden="true">*</span></label><input id="email-address" name="email" type="email" value="alex@example.com" autocomplete="email" required></div>
+            <div class="form-field"><label for="timezone">Time zone</label><select id="timezone" name="timezone"><option value="Asia/Kolkata" selected>India Standard Time (UTC+05:30)</option><option value="Europe/London">London (UTC+00:00)</option><option value="America/New_York">New York (UTC−05:00)</option></select></div>
+          </div>
+          <fieldset class="form-field notification-fieldset">
+            <legend>Notification preferences</legend>
+            <label class="checkbox-label"><input type="checkbox" name="notifications" value="email" checked> Email notifications</label>
+            <label class="checkbox-label"><input type="checkbox" name="notifications" value="product"> Product updates</label>
+            <label class="checkbox-label"><input type="checkbox" name="notifications" value="weekly" checked> Weekly summary</label>
+          </fieldset>
+          <p id="settings-message" class="form-message" role="status" aria-live="polite"></p>
+          <button class="button button-primary" type="submit">Save changes</button>
+        </form>
+      </section>
+      <footer class="page-footer"><p>© 2026 Northstar Workspace.</p><nav aria-label="Footer navigation"><a href="index.html">Overview</a><a href="mailto:support@example.com">Support</a></nav></footer>
+    </main>
+  </div>
+</body>
+</html>
