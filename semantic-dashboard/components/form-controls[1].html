@@ -1,0 +1,15 @@
+<!-- Reusable form-control patterns: labels, hints, fieldsets and native validation. -->
+<form>
+  <div class="form-field">
+    <label for="example-name">Full name <span aria-hidden="true">*</span></label>
+    <input id="example-name" name="name" type="text" autocomplete="name"
+           required minlength="2" aria-describedby="name-hint">
+    <p class="field-hint" id="name-hint">Enter at least two characters.</p>
+  </div>
+  <fieldset class="form-field">
+    <legend>Preferred contact method <span aria-hidden="true">*</span></legend>
+    <label class="radio-label"><input type="radio" name="contact" value="email" required> Email</label>
+    <label class="radio-label"><input type="radio" name="contact" value="phone"> Phone</label>
+  </fieldset>
+  <button class="button button-primary" type="submit">Submit</button>
+</form>
